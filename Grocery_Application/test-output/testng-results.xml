@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-06T11:09:38 IST" name="Suite" finished-at="2026-02-06T11:10:07 IST" duration-ms="29770">
+    <groups>
+    </groups>
+    <test started-at="2026-02-06T11:09:38 IST" name="Test" finished-at="2026-02-06T11:10:07 IST" duration-ms="29770">
+      <class name="testscript.ManageNewsTest">
+        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:testscript.ManageNewsTest@465232e9]" started-at="2026-02-06T11:09:38 IST" name="initializeBrowser" finished-at="2026-02-06T11:09:44 IST" duration-ms="6805" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyWhetherUserCanAddNewnews()[pri:0, instance:testscript.ManageNewsTest@465232e9]" started-at="2026-02-06T11:09:44 IST" name="verifyWhetherUserCanAddNewnews" description="user is trying to add news" finished-at="2026-02-06T11:09:48 IST" duration-ms="4022" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWhetherUserCanAddNewnews -->
+        <test-method is-config="true" signature="driverQuit(org.testng.ITestResult)[pri:0, instance:testscript.ManageNewsTest@465232e9]" started-at="2026-02-06T11:09:48 IST" name="driverQuit" finished-at="2026-02-06T11:09:48 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyWhetherUserCanAddNewnews status=SUCCESS method=ManageNewsTest.verifyWhetherUserCanAddNewnews()[pri:0, instance:testscript.ManageNewsTest@465232e9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driverQuit -->
+        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:testscript.ManageNewsTest@465232e9]" started-at="2026-02-06T11:09:48 IST" name="initializeBrowser" finished-at="2026-02-06T11:09:55 IST" duration-ms="6838" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyWhetherUserCanResetTheDetails()[pri:0, instance:testscript.ManageNewsTest@465232e9]" started-at="2026-02-06T11:09:55 IST" name="verifyWhetherUserCanResetTheDetails" description="user is trying to reset the details" finished-at="2026-02-06T11:09:58 IST" duration-ms="2473" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWhetherUserCanResetTheDetails -->
+        <test-method is-config="true" signature="driverQuit(org.testng.ITestResult)[pri:0, instance:testscript.ManageNewsTest@465232e9]" started-at="2026-02-06T11:09:58 IST" name="driverQuit" finished-at="2026-02-06T11:09:58 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyWhetherUserCanResetTheDetails status=SUCCESS method=ManageNewsTest.verifyWhetherUserCanResetTheDetails()[pri:0, instance:testscript.ManageNewsTest@465232e9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driverQuit -->
+        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:testscript.ManageNewsTest@465232e9]" started-at="2026-02-06T11:09:58 IST" name="initializeBrowser" finished-at="2026-02-06T11:10:05 IST" duration-ms="7292" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyWhetherUserCanSearchDetails()[pri:0, instance:testscript.ManageNewsTest@465232e9]" started-at="2026-02-06T11:10:05 IST" name="verifyWhetherUserCanSearchDetails" description="user is trying to search the details" finished-at="2026-02-06T11:10:07 IST" duration-ms="2255" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWhetherUserCanSearchDetails -->
+        <test-method is-config="true" signature="driverQuit(org.testng.ITestResult)[pri:0, instance:testscript.ManageNewsTest@465232e9]" started-at="2026-02-06T11:10:07 IST" name="driverQuit" finished-at="2026-02-06T11:10:07 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyWhetherUserCanSearchDetails status=SUCCESS method=ManageNewsTest.verifyWhetherUserCanSearchDetails()[pri:0, instance:testscript.ManageNewsTest@465232e9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driverQuit -->
+      </class> <!-- testscript.ManageNewsTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

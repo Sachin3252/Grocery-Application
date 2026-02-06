@@ -1,0 +1,7 @@
+mainproject\Base.class
+reportgeneration\Listeners.class
+testscript\HomeTest.class
+testscript\LoginTest.class
+testscript\ManageNewsTest.class
+testscript\AdminUsersTest.class
+retry\Retry.class
